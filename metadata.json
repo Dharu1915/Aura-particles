@@ -1,0 +1,10 @@
+{
+  "name": "Hand Gesture Particles",
+  "description": "Interactive Three.js particle system controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
